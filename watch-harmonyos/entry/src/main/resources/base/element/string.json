@@ -1,0 +1,56 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Samsun Transit - Watch Module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Samsun Transit Watch Entry"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Samsun Transit"
+    },
+    {
+      "name": "permission_internet",
+      "value": "İnternet erişimi gerekli"
+    },
+    {
+      "name": "permission_location",
+      "value": "Konum erişimi gerekli"
+    },
+    {
+      "name": "app_name",
+      "value": "Samsun Transit"
+    },
+    {
+      "name": "search_hint",
+      "value": "Durak ara..."
+    },
+    {
+      "name": "nearby",
+      "value": "Yakınımda"
+    },
+    {
+      "name": "favorites",
+      "value": "Favoriler"
+    },
+    {
+      "name": "search",
+      "value": "Ara"
+    },
+    {
+      "name": "next_buses",
+      "value": "Gelecek Otobüsler"
+    },
+    {
+      "name": "no_data",
+      "value": "Veri bulunamadı"
+    },
+    {
+      "name": "loading",
+      "value": "Yükleniyor..."
+    }
+  ]
+}
